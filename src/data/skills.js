@@ -1,0 +1,58 @@
+export const skills = [
+  {
+    category: 'Product Management',
+    icon: 'product',
+    items: [
+      'Product Strategy',
+      'Roadmap Planning',
+      'User Research',
+      'A/B Testing',
+      'Agile / Scrum',
+      'PRD Writing',
+      'Stakeholder Management',
+      'Data-Driven Decision Making',
+    ],
+  },
+  {
+    category: 'Digital Marketing',
+    icon: 'marketing',
+    items: [
+      'Google Ads',
+      'Programmatic Advertising',
+      'SEO / SEM',
+      'Campaign Optimization',
+      'Performance Marketing',
+      'Media Planning',
+      'Growth Strategy',
+      'Content Strategy',
+    ],
+  },
+  {
+    category: 'Data & Analytics',
+    icon: 'data',
+    items: [
+      'Google Analytics',
+      'SQL',
+      'Data Visualization',
+      'Decision Science',
+      'Amplitude',
+      'Mixpanel',
+      'Funnel Analysis',
+      'Cohort Analysis',
+    ],
+  },
+  {
+    category: 'Tools & Technologies',
+    icon: 'tools',
+    items: [
+      'Figma',
+      'Notion',
+      'JIRA',
+      'Confluence',
+      'Slack',
+      'Miro',
+      'Google Workspace',
+      'Microsoft Office',
+    ],
+  },
+]
